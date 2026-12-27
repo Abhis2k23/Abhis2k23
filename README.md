@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm Abhishek Kumar Singh 👋
 
-<!--
-**Abhis2k23/Abhis2k23** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Python developer building practical software for web and machine-learning problems.**
 
-Here are some ideas to get you started:
+Based in New Delhi, I enjoy turning complex ideas into focused applications and working across the stack—from Python and AI pipelines to modern web interfaces.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Featured Projects
+
+| Project | What it does | Stack |
+|---|---|---|
+| [Dhoondho-Docs](https://github.com/Abhis2k23/Dhoondho-Docs) | Conversational document assistant for multi-PDF question answering with memory, streaming responses, and prompt chaining | Python, TypeScript, LangChain, Streamlit, React, Docker |
+| [Folio](https://github.com/Abhis2k23/Folio-) | Freelance invoice generator and tracker for creating and managing invoices | TypeScript, JavaScript, HTML, CSS |
+| [Brain Tumor Detection](https://github.com/Abhis2k23/brain-tumor-detection-app) | Machine-learning application for brain-tumor detection | Python, Jupyter Notebook |
+
+## 🛠️ Tech Stack
+
+**Languages:** Python, TypeScript, JavaScript, HTML, CSS  
+**AI & Data:** Machine Learning, LangChain, Streamlit  
+**Web:** React  
+**Tools:** Docker, Git, GitHub Actions
+
+## 🌱 What I'm Working Toward
+
+- Shipping useful, production-minded applications
+- Deepening my machine-learning and full-stack engineering skills
+- Collaborating on software that solves real-world problems
+
+## 🤝 Connect
+
+- GitHub: [@Abhis2k23](https://github.com/Abhis2k23)
+- Location: New Delhi, India
